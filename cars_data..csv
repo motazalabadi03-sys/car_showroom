@@ -1,0 +1,400 @@
+﻿Car_ID,year,make,model,color,Price,Status
+101,2015,Kia,Sorento,white,21500,Available
+102,2015,Kia,Sorento,white,21500,Available
+103,2014,BMW,3 Series,gray,30000,Available
+104,2015,Volvo,S60,white,27750,Available
+105,2014,BMW,6 Series Gran Coupe,gray,67000,Available
+106,2015,Nissan,Altima,gray,10900,Available
+107,2014,BMW,M5,black,65000,Available
+108,2014,Chevrolet,Cruze,black,9800,Available
+109,2014,Audi,A4,white,32250,Available
+110,2014,Chevrolet,Camaro,red,17500,Available
+111,2014,Audi,A6,black,49750,Available
+112,2015,Kia,Optima,red,17700,Available
+113,2015,Ford,Fusion,white,12000,Available
+114,2015,Kia,Sorento,silver,21500,Available
+115,2014,Chevrolet,Cruze,blue,10600,Available
+116,2015,Nissan,Altima,black,14100,Available
+117,2015,Hyundai,Sonata,red,4200,Available
+118,2014,Audi,Q5,white,40000,Available
+119,2014,Chevrolet,Camaro,black,17000,Available
+120,2014,BMW,6 Series,black,67200,Available
+121,2015,Chevrolet,Impala,silver,7200,Available
+122,2014,BMW,5 Series,black,30000,Available
+123,2014,Chevrolet,Camaro,black,14700,Available
+124,2015,Audi,A3,gray,23750,Available
+125,2014,BMW,6 Series,black,65000,Available
+126,2015,Hyundai,Sonata,silver,8500,Available
+127,2015,Volvo,XC70,brown,32500,Available
+128,2015,Volvo,XC70,beige,32500,Available
+129,2014,BMW,X5,gray,34000,Available
+130,2014,Chevrolet,Camaro,gray,19500,Available
+131,2014,Chevrolet,Cruze,gray,11500,Available
+132,2014,Audi,SQ5,white,47500,Available
+133,2015,Kia,Sorento,red,20750,Available
+134,2014,Audi,S5,black,44500,Available
+135,2015,Kia,Sorento,gray,21000,Available
+136,2014,Buick,Verano,gray,9200,Available
+137,2015,Chevrolet,Suburban,black,59900,Available
+138,2014,BMW,3 Series,black,30500,Available
+139,2014,BMW,M5,black,64250,Available
+140,2014,BMW,3 Series,white,27500,Available
+141,2014,Cadillac,ELR,gray,44000,Available
+142,2015,Hyundai,Sonata,silver,10000,Available
+143,2014,BMW,6 Series,white,65000,Available
+144,2015,Volvo,V60,white,30000,Available
+145,2014,Chevrolet,Cruze,white,2000,Available
+146,2014,BMW,X6,white,51700,Available
+147,2015,Volvo,V60,black,30000,Available
+148,2014,Chevrolet,Cruze,silver,13000,Available
+149,2014,Acura,ILX,gray,21250,Available
+150,2015,Kia,Sorento,silver,20750,Available
+151,2015,Volvo,V60,silver,30000,Available
+152,2015,Nissan,Altima,gray,11600,Available
+153,2014,BMW,6 Series Gran Coupe,white,66100,Available
+154,2015,Nissan,Altima,black,11500,Available
+155,2015,Kia,K900,blue,40000,Available
+156,2015,Kia,Sorento,silver,20500,Available
+157,2015,Chevrolet,Malibu,silver,9800,Available
+158,2015,Lexus,RX 350,white,38400,Available
+159,2015,Kia,Sorento,white,19300,Available
+160,2014,BMW,M5,gray,77250,Available
+161,2015,Kia,K900,white,41000,Available
+162,2015,Audi,A3,white,17300,Available
+163,2015,Nissan,Versa,purple,11000,Available
+164,2014,Chevrolet,Camaro,black,20600,Available
+165,2015,Hyundai,Elantra,silver,10500,Available
+166,2015,Kia,Sorento,white,21250,Available
+167,2014,Chevrolet,Camaro,gray,19600,Available
+168,2015,Audi,A3,gray,25750,Available
+169,2014,BMW,6 Series,black,65000,Available
+170,2015,Nissan,Versa Note,red,9000,Available
+171,2014,Audi,A8,black,50000,Available
+172,2014,BMW,X1,white,26500,Available
+173,2014,BMW,,black,66000,Available
+174,2014,Chevrolet,Camaro,red,13600,Available
+175,2015,Volvo,V60,silver,28000,Available
+176,2014,BMW,6 Series,black,61500,Available
+177,2014,Chevrolet,Camaro,black,13000,Available
+178,2014,BMW,6 Series Gran Coupe,white,58000,Available
+179,2015,Kia,Sorento,silver,22250,Available
+180,2015,Kia,Sorento,white,22500,Available
+181,2014,Buick,Enclave,gray,24100,Available
+182,2014,BMW,M5,white,65000,Available
+183,2014,BMW,M5,white,65801,Available
+184,2014,Audi,TTS,silver,34250,Available
+185,2015,Hyundai,Elantra,red,10600,Available
+186,2014,BMW,4 Series,white,39750,Available
+187,2015,Kia,Sorento,silver,21500,Available
+188,2014,Chevrolet,Cruze,black,13700,Available
+189,2014,Chevrolet,Cruze,blue,13200,Available
+190,2014,Chevrolet,Silverado 2500HD,white,34000,Available
+191,2015,Kia,Sorento,gray,20500,Available
+192,2015,Hyundai,Elantra,blue,10000,Available
+193,2015,Hyundai,Elantra,silver,13200,Available
+194,2014,Acura,MDX,white,41500,Available
+195,2015,Ford,Fusion,white,12000,Available
+196,2014,BMW,6 Series,silver,67200,Available
+197,2014,Chevrolet,Cruze,silver,10000,Available
+198,2014,Chevrolet,Silverado 1500,black,30250,Available
+199,2014,Chevrolet,Cruze,silver,13600,Available
+200,2015,Kia,Sorento,burgundy,21000,Available
+201,2014,Chevrolet,Cruze,red,3300,Available
+202,2015,Volvo,V60,white,30000,Available
+203,2014,Chevrolet,Camaro,white,18500,Available
+204,2015,Nissan,Altima,gray,9500,Available
+205,2014,BMW,6 Series,silver,62000,Available
+206,2015,Hyundai,Elantra,blue,5800,Available
+207,2014,BMW,5 Series,white,46500,Available
+208,2014,BMW,6 Series,white,65000,Available
+209,2015,Kia,Sorento,white,21750,Available
+210,2014,Cadillac,SRX,white,30000,Available
+211,2014,BMW,X5,white,57250,Available
+212,2015,Hyundai,Elantra,silver,9000,Available
+213,2014,Chevrolet,Cruze,gray,11700,Available
+214,2014,Chevrolet,Silverado 1500,white,30000,Available
+215,2015,Kia,Sorento,burgundy,20500,Available
+216,2015,Kia,Sorento,purple,20750,Available
+217,2014,Acura,ILX,silver,20400,Available
+218,2015,Kia,Sorento,gray,20750,Available
+219,2015,Volvo,V60,white,30000,Available
+220,2014,Chevrolet,Camaro,black,10250,Available
+221,2014,Chevrolet,Cruze,gray,12800,Available
+222,2015,Hyundai,Elantra,white,6600,Available
+223,2013,Infiniti,G Coupe,white,25000,Available
+224,2013,Infiniti,G Sedan,black,27250,Available
+225,2013,Infiniti,G Sedan,white,22500,Available
+226,2013,Infiniti,G Coupe,black,26750,Available
+227,2013,Infiniti,G Coupe,black,26500,Available
+228,2013,Infiniti,G Sedan,blue,23750,Available
+229,2013,Infiniti,G Sedan,white,24500,Available
+230,2013,Infiniti,FX,black,32000,Available
+231,2013,Infiniti,G Sedan,blue,21750,Available
+232,2013,Hyundai,Santa Fe,white,27000,Available
+233,2013,Hyundai,Genesis,gray,27400,Available
+234,2013,Hyundai,Equus,gray,25000,Available
+235,2013,Infiniti,G Sedan,â€”,24250,Available
+236,2013,Hyundai,Elantra,red,10700,Available
+237,2013,Hyundai,Santa Fe,white,30800,Available
+238,2013,Hyundai,Elantra,silver,11000,Available
+239,2013,Infiniti,G Coupe,gray,26250,Available
+240,2013,Hyundai,Elantra,silver,8800,Available
+241,2013,Infiniti,G Sedan,white,23250,Available
+242,2013,Infiniti,G Coupe,white,27000,Available
+243,2013,Hyundai,Sonata,silver,11500,Available
+244,2013,Hyundai,Elantra,white,12300,Available
+245,2013,Hyundai,Sonata,blue,11400,Available
+246,2013,Hyundai,Elantra,black,11750,Available
+247,2013,Hyundai,Sonata Hybrid,silver,16500,Available
+248,2013,Infiniti,G Sedan,black,23500,Available
+249,2013,Hyundai,Sonata Hybrid,white,18800,Available
+250,2013,Hyundai,Santa Fe,gray,19200,Available
+251,2013,Infiniti,G Sedan,gray,22750,Available
+252,2013,Infiniti,G Sedan,gray,23000,Available
+253,2013,Infiniti,G Sedan,silver,21000,Available
+254,2013,Infiniti,G Sedan,white,24750,Available
+255,2013,Infiniti,G Coupe,â€”,26500,Available
+256,2013,Infiniti,G Sedan,black,23000,Available
+257,2013,Hyundai,Sonata,gray,13400,Available
+258,2013,Hyundai,Santa Fe,black,26000,Available
+259,2013,Hyundai,Sonata,gray,11900,Available
+260,2013,Hyundai,Sonata,black,16200,Available
+261,2013,Hyundai,Elantra,gray,11700,Available
+262,2013,Hyundai,Sonata Hybrid,black,17700,Available
+263,2013,Hyundai,Elantra,gold,6700,Available
+264,2013,Infiniti,G Sedan,white,25250,Available
+265,2013,Infiniti,G Sedan,white,21000,Available
+266,2013,Infiniti,G Sedan,white,23000,Available
+267,2013,Infiniti,G Sedan,black,22750,Available
+268,2013,Infiniti,G Sedan,black,22000,Available
+269,2013,Infiniti,G Sedan,gray,21250,Available
+270,2013,Hyundai,Elantra,white,11000,Available
+271,2013,Hyundai,Santa Fe,black,24100,Available
+272,2013,Infiniti,G Sedan,white,25000,Available
+273,2013,Infiniti,G Sedan,gray,24500,Available
+274,2013,Hyundai,Sonata,white,18100,Available
+275,2013,Infiniti,G Sedan,black,22000,Available
+276,2013,Hyundai,Accent,black,8100,Available
+277,2013,Infiniti,G Sedan,gray,23000,Available
+278,2013,Hyundai,Veloster,white,16100,Available
+279,2013,Infiniti,G Coupe,gray,25500,Available
+280,2013,Hyundai,Accent,silver,3500,Available
+281,2013,Hyundai,Elantra Coupe,black,16100,Available
+282,2013,Infiniti,G Coupe,white,26000,Available
+283,2013,Infiniti,G Sedan,black,25000,Available
+284,2013,Infiniti,G Sedan,blue,23500,Available
+285,2013,Infiniti,G Sedan,gray,24750,Available
+286,2013,Infiniti,G Sedan,â€”,21750,Available
+287,2013,Infiniti,G Sedan,white,20250,Available
+288,2013,Hyundai,Sonata,white,6500,Available
+289,2013,Infiniti,G Sedan,blue,22750,Available
+290,2013,Infiniti,G Sedan,white,23500,Available
+291,2013,Infiniti,G Sedan,gray,18750,Available
+292,2013,Hyundai,Sonata,silver,13200,Available
+293,2013,Infiniti,G Sedan,white,20750,Available
+294,2013,Hyundai,Sonata Hybrid,silver,18500,Available
+295,2013,Hyundai,Accent,black,11300,Available
+296,2013,Hyundai,Elantra,beige,11800,Available
+297,2013,Infiniti,G Sedan,white,24500,Available
+298,2013,Infiniti,FX,gray,27250,Available
+299,2013,Hyundai,Elantra,gray,8800,Available
+300,2013,Infiniti,G Sedan,white,23500,Available
+301,2013,Infiniti,G Sedan,gray,24500,Available
+302,2013,Hyundai,Accent,gray,9400,Available
+303,2013,Hyundai,Azera,silver,20300,Available
+304,2013,Hyundai,Santa Fe,black,25800,Available
+305,2013,Hyundai,Elantra,gray,7600,Available
+306,2013,Hyundai,Sonata Hybrid,white,14800,Available
+307,2013,Infiniti,G Sedan,gray,18250,Available
+308,2013,Hyundai,Elantra,gray,8700,Available
+309,2013,Infiniti,G Coupe,black,21500,Available
+310,2013,Infiniti,G Coupe,black,22500,Available
+311,2013,Infiniti,G Sedan,blue,20500,Available
+312,2013,Infiniti,G Sedan,gray,21000,Available
+313,2013,Hyundai,Tucson,red,17500,Available
+314,2013,Infiniti,G Sedan,gray,23750,Available
+315,2013,Infiniti,G Sedan,gray,21000,Available
+316,2013,Hyundai,Sonata,white,12700,Available
+317,2013,Hyundai,Elantra,black,16500,Available
+318,2013,Hyundai,Azera,black,21400,Available
+319,2013,Infiniti,G Sedan,gray,25750,Available
+320,2013,Infiniti,G Sedan,white,25000,Available
+321,2013,Infiniti,G Sedan,brown,22000,Available
+322,2013,Hyundai,Sonata Hybrid,white,18200,Available
+323,2013,Infiniti,G Sedan,gray,18000,Available
+324,2013,Hyundai,Azera,silver,22200,Available
+325,2013,Infiniti,G Coupe,white,26250,Available
+326,2013,Hyundai,Sonata,blue,11900,Available
+327,2013,Infiniti,G Sedan,white,23000,Available
+328,2013,Hyundai,Genesis,white,27500,Available
+329,2013,Hyundai,Equus,white,25000,Available
+330,2013,Infiniti,G Sedan,white,26500,Available
+331,2013,Hyundai,Sonata,blue,12200,Available
+332,2013,Hyundai,Elantra,gray,8700,Available
+333,2013,Hyundai,Elantra,red,10800,Available
+334,2013,Infiniti,G Sedan,gray,21750,Available
+335,2013,Infiniti,G Sedan,gray,23500,Available
+336,2013,Infiniti,G Sedan,gray,22000,Available
+337,2013,Hyundai,Elantra,red,4500,Available
+338,2013,Infiniti,G Sedan,white,23500,Available
+339,2013,Hyundai,Veloster,black,16300,Available
+340,2013,Infiniti,G Sedan,gray,22750,Available
+341,2013,Infiniti,G Sedan,silver,24500,Available
+342,2013,Hyundai,Sonata Hybrid,silver,14900,Available
+343,2013,Infiniti,G Sedan,black,21000,Available
+344,2013,Infiniti,G Sedan,black,24750,Available
+345,2013,Hyundai,Sonata,gray,8400,Available
+346,2013,Infiniti,G Coupe,gray,23500,Available
+347,2013,Infiniti,G Sedan,white,21000,Available
+348,2013,Hyundai,Elantra,red,9400,Available
+349,2013,Infiniti,G Coupe,white,26000,Available
+350,2013,Hyundai,Azera,black,21400,Available
+351,2013,Hyundai,Sonata Hybrid,red,17100,Available
+352,2013,Infiniti,G Sedan,gray,22250,Available
+353,2013,Hyundai,Accent,white,7800,Available
+354,2013,Infiniti,G Sedan,gray,21000,Available
+355,2013,Hyundai,Accent,gray,11900,Available
+356,2013,Hyundai,Elantra,gray,11600,Available
+357,2013,Infiniti,G Sedan,white,23000,Available
+358,2013,Hyundai,Sonata,silver,9750,Available
+359,2013,Hyundai,Sonata,white,12000,Available
+360,2013,Infiniti,G Coupe,gray,26500,Available
+361,2013,Infiniti,G Sedan,white,25250,Available
+362,2013,Infiniti,G Sedan,gray,24000,Available
+363,2013,Hyundai,Sonata,gray,17200,Available
+364,2013,Infiniti,G Coupe,gray,25000,Available
+365,2013,Hyundai,Genesis,silver,22200,Available
+366,2013,Hyundai,Santa Fe,gray,21400,Available
+367,2013,Hyundai,Sonata,black,12100,Available
+368,2013,Hyundai,Elantra,black,11500,Available
+369,2013,Infiniti,G Sedan,blue,23250,Available
+370,2013,Hyundai,Genesis,white,22500,Available
+371,2013,Hyundai,Elantra,gray,11800,Available
+372,2013,Hyundai,Elantra,gray,12600,Available
+373,2013,Infiniti,G Coupe,black,25500,Available
+374,2013,Infiniti,G Sedan,silver,21500,Available
+375,2013,Hyundai,Santa Fe,gray,25500,Available
+376,2013,Hyundai,Elantra Coupe,blue,2500,Available
+377,2013,Infiniti,G Sedan,blue,24750,Available
+378,2013,Hyundai,Elantra,gray,11300,Available
+379,2013,Hyundai,Equus,black,36000,Available
+380,2013,Hyundai,Elantra,silver,11500,Available
+381,2013,Infiniti,G Sedan,black,24500,Available
+382,2013,Hyundai,Sonata Hybrid,silver,15800,Available
+383,2013,Infiniti,G Sedan,â€”,24500,Available
+384,2013,Hyundai,Accent,silver,11400,Available
+385,2013,Infiniti,G Sedan,white,21250,Available
+386,2013,Infiniti,G Sedan,black,26250,Available
+387,2013,Infiniti,G Sedan,silver,25000,Available
+388,2013,Infiniti,G Sedan,black,24500,Available
+389,2013,Hyundai,Sonata Hybrid,white,16100,Available
+390,2013,Hyundai,Sonata,silver,13700,Available
+391,2013,Infiniti,G Sedan,black,26000,Available
+392,2013,Infiniti,G Sedan,black,21500,Available
+393,2013,Infiniti,G Sedan,gray,24000,Available
+394,2013,Infiniti,G Sedan,white,23500,Available
+395,2013,Hyundai,Elantra,silver,7500,Available
+396,2013,Hyundai,Elantra,red,13800,Available
+397,2013,Infiniti,G Sedan,white,22000,Available
+398,2013,Hyundai,Veloster,yellow,11300,Available
+399,2013,Hyundai,Elantra,gray,9400,Available
+400,2013,Hyundai,Sonata,white,13400,Available
+401,2013,Hyundai,Sonata,red,10700,Available
+402,2013,Hyundai,Santa Fe,blue,22200,Available
+403,2013,Infiniti,G Sedan,black,21750,Available
+404,2013,Hyundai,Genesis Coupe,red,23000,Available
+405,2013,Hyundai,Sonata Hybrid,black,18400,Available
+406,2013,Hyundai,Santa Fe,green,17400,Available
+407,2013,Hyundai,Genesis,silver,27200,Available
+408,2013,Infiniti,G Sedan,white,24750,Available
+409,2013,Hyundai,Sonata,silver,12300,Available
+410,2013,Hyundai,Sonata,black,11700,Available
+411,2013,Hyundai,Accent,green,9500,Available
+412,2013,Infiniti,G Sedan,black,24500,Available
+413,2013,Infiniti,G Sedan,gray,21500,Available
+414,2013,Infiniti,G Sedan,blue,24250,Available
+415,2013,Infiniti,G Sedan,gray,21750,Available
+416,2013,Hyundai,Tucson,white,17500,Available
+417,2013,Hyundai,Sonata Hybrid,silver,19900,Available
+418,2013,Infiniti,G Sedan,white,20500,Available
+419,2013,Hyundai,Elantra,gray,11700,Available
+420,2013,Hyundai,Elantra,black,12600,Available
+421,2013,Infiniti,G Sedan,black,21500,Available
+422,2013,Hyundai,Sonata Hybrid,black,18600,Available
+423,2013,Infiniti,G Coupe,â€”,26500,Available
+424,2013,Infiniti,G Sedan,black,24000,Available
+425,2013,Infiniti,G Sedan,white,26000,Available
+426,2013,Infiniti,G Sedan,blue,24000,Available
+427,2013,Infiniti,G Sedan,blue,23000,Available
+428,2013,Hyundai,Elantra,white,15900,Available
+429,2013,Infiniti,G Coupe,gray,24250,Available
+430,2013,Infiniti,G Coupe,gray,25000,Available
+431,2013,Infiniti,G Sedan,white,24750,Available
+432,2013,Hyundai,Genesis,black,12500,Available
+433,2013,Infiniti,G Sedan,black,25000,Available
+434,2013,Hyundai,Sonata,white,12300,Available
+435,2013,Infiniti,G Sedan,white,25750,Available
+436,2013,Hyundai,Sonata,blue,12400,Available
+437,2013,Infiniti,G Sedan,gray,25750,Available
+438,2013,Hyundai,Sonata,blue,10100,Available
+439,2013,Hyundai,Santa Fe,silver,20800,Available
+440,2013,Hyundai,Accent,gold,6700,Available
+441,2013,Infiniti,G Sedan,gray,24000,Available
+442,2013,Hyundai,Sonata,â€”,12400,Available
+443,2013,Infiniti,G Sedan,gray,24750,Available
+444,2013,Hyundai,Elantra,silver,11300,Available
+445,2013,Infiniti,G Coupe,gray,26500,Available
+446,2013,Infiniti,G Sedan,gray,22000,Available
+447,2013,Infiniti,G Sedan,gray,22000,Available
+448,2013,Infiniti,G Coupe,white,23250,Available
+449,2013,Infiniti,G Sedan,white,24250,Available
+450,2013,Hyundai,Elantra,brown,5200,Available
+451,2013,Infiniti,G Sedan,â€”,24750,Available
+452,2013,Hyundai,Sonata,blue,16900,Available
+453,2013,Hyundai,Elantra,gray,7700,Available
+454,2013,Hyundai,Sonata,white,12900,Available
+455,2013,Jeep,Wrangler,red,35250,Available
+456,2013,Kia,Optima,white,16800,Available
+457,2013,Nissan,Altima,red,13800,Available
+458,2013,Mercedes-Benz,S-Class,black,45500,Available
+459,2013,Nissan,Altima,black,11900,Available
+460,2013,Lexus,GS 350,white,32100,Available
+461,2013,Mitsubishi,Outlander,silver,15000,Available
+462,2013,Kia,Optima,black,16500,Available
+463,2013,Mercedes-Benz,C-Class,â€”,25750,Available
+464,2013,Kia,Optima,black,21250,Available
+465,2013,Nissan,Altima,black,12100,Available
+466,2013,Nissan,Altima,silver,13000,Available
+467,2013,Infiniti,G Sedan,gray,22250,Available
+468,2013,Nissan,Altima,silver,13600,Available
+469,2013,Jeep,Wrangler,black,27000,Available
+470,2013,Mazda,Mazda2,black,9100,Available
+471,2013,Nissan,Altima,red,13600,Available
+472,2013,Kia,Rio,silver,8900,Available
+473,2013,Mercedes-Benz,C-Class,white,25000,Available
+474,2013,Kia,Optima,black,11700,Available
+475,2013,Nissan,Altima,black,12200,Available
+476,2013,Mazda,Mazda2,red,8500,Available
+477,2013,Infiniti,M,â€”,33500,Available
+478,2013,Kia,Optima,black,16100,Available
+479,2013,Nissan,370Z,silver,28750,Available
+480,2013,Kia,Soul,black,11000,Available
+481,2013,Kia,Sorento,silver,12750,Available
+482,2013,Kia,Rio,black,9800,Available
+483,2013,Kia,Soul,silver,6900,Available
+484,2013,Mitsubishi,Outlander Sport,blue,14000,Available
+485,2013,Mercedes-Benz,C-Class,black,21000,Available
+486,2013,Mercedes-Benz,SLK-Class,black,37000,Available
+487,2013,Lexus,ES 350,gray,27750,Available
+488,2013,Mercedes-Benz,E-Class,black,31750,Available
+489,2013,Mazda,Mazda3,gray,10600,Available
+490,2013,MINI,Cooper Clubman,green,13600,Available
+491,2013,MINI,Cooper,blue,15000,Available
+492,2013,Mercedes-Benz,S-Class,black,54250,Available
+493,2013,Mazda,CX-9,red,20500,Available
+494,2013,Infiniti,G Sedan,gray,20250,Available
+495,2013,Nissan,Altima,black,8000,Available
+496,2013,Kia,Forte,black,9200,Available
+497,2013,Mazda,CX-9,gray,20000,Available
+498,2013,Kia,Sorento,burgundy,21500,Available
+499,2013,Nissan,Altima,red,13500,Available

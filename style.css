@@ -1,0 +1,117 @@
+/* 1. إعدادات الصفحة العامة */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    text-align: center;
+}
+
+/* 2. تصميم الهيدر (صورة الخلفية) */
+.hero-section {
+    width: 100%;
+    height: 300px;
+    background: url('image/111yu.jpeg') no-repeat center center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+    margin-bottom: 30px;
+    border-bottom: 5px solid #2c3e50;
+}
+
+/* 3. تصميم الجدول العصري */
+table {
+    width: 90%;
+    margin: 0 auto 50px;
+    border-collapse: collapse;
+    background: rgb(124, 119, 119);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(129, 113, 113, 0.1);
+}
+
+th {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    font-weight: 600;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* 4. تحسين الصور والأزرار */
+img {
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+.btn-buy {
+    background: #27ae60;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-buy:hover {
+    background: #219150;
+    box-shadow: 0 4px 8px rgba(39, 174, 96, 0.3);
+}
+
+/* 5. تنسيق التقييم */
+.star-rating {
+    font-size: 20px;
+    color: #f39c12;
+}
+.btn-buy {
+    display: inline-block;
+    padding: 10px 25px;
+    background: linear-gradient(45deg, #27ae60, #2ecc71); /* تدرج لوني أخضر */
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 50px; /* شكل بيضاوي عصري */
+    font-weight: bold;
+    font-size: 14px;
+    transition: all 0.4s ease; /* سرعة التحول */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border: none;
+    cursor: pointer;
+}
+
+.btn-buy:hover {
+    background: linear-gradient(45deg, #219150, #27ae60);
+    transform: translateY(-3px) scale(1.05); /* ارتفاع طفيف عند التمرير */
+    box-shadow: 0 8px 15px rgba(39, 174, 96, 0.4); /* ظل أقوى */
+}
+
+.btn-buy:active {
+    transform: translateY(0); /* تأثير الضغط */
+}
+.hero-section {
+    width: 100%;
+    height: 350px; 
+    background: url('image/www2.jpeg') no-repeat center center;
+    background-size: cover; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+    position: relative;
+}
